@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline}
+
+.hero {
+    height: 100vh;
+   background-image:url("trav.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+	background-repeat:no-repeat;
+	background-size:cover;
+    text-align: center;
+}
+
+.her {
+    height: 100vh;
+   background-image:url("traval.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+	background-repeat:no-repeat;
+	background-size:cover;
+    text-align: center;
+}
+.hero h1 {
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+}
+
+section {
+    padding: 80px 40px;
+}
+
+h2 {
+    text-align: center;
+    color: #0a6cf1;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px #ccc;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card a {
+    display: block;
+    padding: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+
+.place {
+    margin-bottom: 40px;
+}
+
+.place img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #0a6cf1;
+    color: white;
+    text-decoration: none;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
