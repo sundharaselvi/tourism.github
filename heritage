@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Heritage Places</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+ <a href="index.html">Home</a>
+</nav>
+
+<section>
+<h2>Heritage Places</h2>
+
+<!-- Mahabalipuram -->
+<img src="mahabalipuram.jpg" width="300">
+<p><b>Mahabalipuram</b></p>
+<p>Location : Tamil Nadu</p>
+<p>Famous for : Rock-cut temples</p>
+<p>UNESCO Site : Yes</p>
+<p>Built by : Pallava Dynasty</p>
+
+<hr>
+
+<!-- Chettinad Palace -->
+<img src="chettinad.jpg" width="300">
+<p><b>Chettinad Palace</b></p>
+<p>Location : Karaikudi</p>
+<p>Famous for : Grand mansions</p>
+<p>Architecture : Chettiar style</p>
+<p>Period : 19th Century</p>
+
+<hr>
+
+<!-- Gangaikonda Cholapuram -->
+<img src="gangaikonda.jpg" width="300">
+<p><b>Gangaikonda Cholapuram</b></p>
+<p>Location : Ariyalur</p>
+<p>Famous for : Chola temple</p>
+<p>Built by : Rajendra Chola I</p>
+<p>UNESCO Site : Yes</p>
+
+<hr>
+
+<!-- Darasuram -->
+<img src="darasuram.jpg" width="300">
+<p><b>Darasuram Temple</b></p>
+<p>Location : Near Kumbakonam</p>
+<p>Famous for : Stone carvings</p>
+<p>Built by : Raja Raja Chola II</p>
+<p>UNESCO Site : Yes</p>
+
+<hr>
+
+<!-- Thirumalai Nayakkar Palace -->
+<img src="nayakkar.jpg" width="300">
+<p><b>Thirumalai Nayakkar Palace</b></p>
+<p>Location : Madurai</p>
+<p>Famous for : Palace architecture</p>
+<p>Built by : Thirumalai Nayak</p>
+<p>Period : 17th Century</p>
+
+<a class="back" href="index.html">⬅ Back to Home</a>
+</section>
+
+<footer>© 2026 Tourism Website</footer>
+</body>
+</html>

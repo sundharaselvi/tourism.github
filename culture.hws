@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Historical Places</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+ <a href="index.html">Home</a>
+</nav>
+
+<section>
+<h2>Historical Places</h2>
+
+<!-- Taj Mahal -->
+<img src="taj.jpg" width="300">
+<p><b>Taj Mahal</b></p>
+<p>Location : Agra, Uttar Pradesh</p>
+<p>Built by : Shah Jahan</p>
+<p>Famous for : White marble monument</p>
+<p>Timings : 6:30 AM – 6:30 PM</p>
+
+<hr>
+
+<!-- Victoria Memorial -->
+<img src="victoria.jpg" width="300">
+<p><b>Victoria Memorial</b></p>
+<p>Location : Kolkata, West Bengal</p>
+<p>Built for : Queen Victoria</p>
+<p>Famous for : British architecture</p>
+<p>Timings : 10:00 AM – 5:00 PM</p>
+
+<hr>
+
+<!-- Ajanta & Ellora -->
+<img src="ajanta.jpg" width="300">
+<p><b>Ajanta & Ellora Caves</b></p>
+<p>Location : Maharashtra</p>
+<p>Famous for : Rock-cut caves</p>
+<p>Religion : Buddhism & Hinduism</p>
+<p>Timings : 9:00 AM – 5:30 PM</p>
+
+<hr>
+
+<!-- Elephanta -->
+<img src="elephanta.jpg" width="300">
+<p><b>Elephanta Caves</b></p>
+<p>Location : Mumbai Harbour</p>
+<p>Dedicated to : Lord Shiva</p>
+<p>Famous for : Stone sculptures</p>
+<p>Timings : 9:00 AM – 5:30 PM</p>
+
+<a class="back" href="index.html">⬅ Back to Home</a>
+</section>
+
+<footer>© 2026 Tourism Website</footer>
+</body>
+</html>
